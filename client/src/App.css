@@ -1,0 +1,42 @@
+.App {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #eef2ff 0, #f5f7fb 40%, #f9fafb 100%);
+}
+
+.app-container {
+  max-width: 1200px;
+  padding-inline: 1rem;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.section-title {
+  font-weight: 500;
+}
+
+.theme-dark {
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+.theme-dark .card {
+  background-color: #030712;
+  color: #f9fafb;
+}
+
+.theme-dark .card-header {
+  background-color: #111827;
+}
+
+.dark-body {
+  background-color: #030712;
+  color: #f9fafb;
+}
+
+.dark-body #root {
+  /* Ensure the React root blends seamlessly with the dark body background. */
+  background-color: transparent;
+}

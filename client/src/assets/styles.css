@@ -1,0 +1,35 @@
+.page-title {
+  font-weight: 600;
+}
+
+.card-header {
+  font-weight: 500;
+  background-color: #ffffff;
+}
+
+.card {
+  border-radius: 0.6rem;
+  transition: box-shadow 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0.35rem 0.8rem rgba(15, 23, 42, 0.08);
+}
+
+table.table {
+  margin-bottom: 0;
+}
+
+.chart-wrapper {
+  min-height: 220px;
+}
+
+.form-control,
+.form-select {
+  font-size: 0.9rem;
+}
+
+.badge {
+  font-weight: 500;
+}
