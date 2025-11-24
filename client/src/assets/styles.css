@@ -1,10 +1,12 @@
 .page-title {
-  font-weight: 600;
+  font-weight: 650;
+  letter-spacing: 0.01em;
 }
 
 .card-header {
   font-weight: 500;
   background-color: #ffffff;
+  border-bottom: 2px solid rgba(59, 130, 246, 0.08);
 }
 
 .card {
@@ -23,6 +25,11 @@ table.table {
 
 .chart-wrapper {
   min-height: 220px;
+  transition: transform 0.15s ease-in-out;
+}
+
+.chart-wrapper:hover {
+  transform: translateY(-2px);
 }
 
 .form-control,
